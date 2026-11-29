@@ -1,6 +1,6 @@
 # Highva Privacy Policy
 
-**Effective date:** Oct. 7, 2026 · **Last updated:** Oct. 29, 2026
+**Effective date:** Oct. 7, 2026 · **Last updated:** Nov. 29, 2026
 **Who we are:** Highva is an iPhone app made by Koby Hilbig ("we", "us"). Contact:
 support@highva.app.
 
@@ -42,7 +42,8 @@ computer), Apple's backup may include it, under Apple's privacy policy.
 ## 2. The AI coach (optional)
 
 The AI coach writes your chat replies, journal advice, journal analysis, morning advice, the Roast, goal
-tips, suggested tasks, your goal-achieved message, and short descriptions of your vision board photos.
+tips, suggested tasks, your goal-achieved message, your year-in-review recap, and short descriptions of your
+vision board photos.
 
 **It's off until you turn it on.** The first time, and whenever what's shared changes, the app shows
 exactly what will be sent and asks you to agree. You can turn it off anytime in **Account → AI Coach**.
@@ -134,8 +135,8 @@ and values from a fixed, pre-approved list, and checks every event before it lea
 **Also not used:** no session recording or screen recording, no tracking of where you tap, no crash reports
 that could include text, and no advertising. No event ever records that crisis resources were shown.
 
-PostHog is set to **discard your network (IP) address**. It may still estimate an approximate country from
-it before discarding it. **PostHog deletes analytics events automatically after one year** (the retention
+PostHog is set to **discard your network (IP) address**, and the app tells PostHog not to look up your
+location from it, so **no location is kept**, not even a country. **PostHog deletes analytics events automatically after one year** (the retention
 period of our PostHog plan). Because the events aren't attached to a profile, PostHog may not let us delete
 them one person at a time before then. To stop anything more being recorded, turn off **Share usage
 analytics**; to start fresh with a new analytics ID, use **Delete my server data** (section 11). If you'd
@@ -197,6 +198,11 @@ aren't sent to PostHog or anyone else, and they're never used for advertising.
 - **Wikipedia and Wikimedia Commons** (quote authors' photos and facts, Habits of the Greats): the app asks
   Wikipedia for the person's page and loads their photo. Only the person's name is sent. Wikimedia's privacy
   policy: https://foundation.wikimedia.org/wiki/Policy:Privacy_policy
+- **Expo** (app updates; 650 Industries, Inc., United States): when the app opens, it asks Expo's update
+  service whether a newer version of the app's code is available, and downloads it if so. Expo receives your
+  device's network address, the app's version and a random ID the update system creates when the app is
+  installed (not your name, Apple ID or a device identifier). Nothing you create in the app is sent. Expo's
+  privacy policy: https://expo.dev/privacy
 - **Pinterest** (only if you connect a board): the app loads that public board's feed and its images from
   Pinterest. Pinterest's privacy policy: https://policy.pinterest.com/privacy-policy
 

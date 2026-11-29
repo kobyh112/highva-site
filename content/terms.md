@@ -1,6 +1,6 @@
 # Highva Terms of Use
 
-**Effective date:** Oct. 7, 2026 · **Last updated:** Oct. 29, 2026
+**Effective date:** Oct. 7, 2026 · **Last updated:** Nov. 29, 2026
 
 These terms are an agreement between you and Koby Hilbig ("we", "us"), the maker of
 Highva. By using Highva, you agree to them. If you don't agree, please don't use the app.
@@ -93,8 +93,7 @@ waived.
 
 ## 10. Ending
 
-You can stop using Highva anytime by deleting the app. To delete your data on our server, use Account → AI
-Coach → Delete my AI coach data.
+You can stop using Highva anytime by deleting the app. To delete your data on our server, use Account → Privacy → Delete my server data.
 
 ## 11. Changes to these terms
 
