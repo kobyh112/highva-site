@@ -1,7 +1,7 @@
 # Highva Privacy Policy
 
-**Effective date:** Oct. 7, 2026 · **Last updated:** Nov. 29, 2026
-**Who we are:** Highva is an iPhone app made by Koby Hilbig ("we", "us"). Contact:
+**Effective date:** Oct. 7, 2026 · **Last updated:** Nov. 30, 2026
+**Who we are:** Highva is an iPhone app made by Erin Bailey ("we", "us"). Contact:
 support@highva.app.
 
 ## The short version

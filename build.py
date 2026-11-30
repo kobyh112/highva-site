@@ -8,6 +8,8 @@ Pages:
   privacy/index.html  Privacy Policy (content/privacy.md)
   terms/index.html    Terms of Use   (content/terms.md)
   support/index.html  Support + FAQ  (content/support.html)
+  health-data/index.html  Consumer Health Data Privacy Policy (content/health-data.md;
+                      Washington's My Health My Data Act; linked in every page's footer, the home page included)
 
 The two legal documents are written in a small part of Markdown: headings
 (#, ##), paragraphs, bullet and numbered lists, **bold**, and plain web
@@ -26,12 +28,16 @@ ROOT = Path(__file__).parent
 SITE = "https://highva.app"
 EMAIL = "support@highva.app"
 
+# The Consumer Health Data Privacy Policy goes live with the app update that starts analytics off for under-18s.
+PUBLISH_HEALTH = False
+
 PAGES = [
     # (output, title, description, source, nav key)
     ("index.html", "Highva", "Set your vision. Create a system. Break goals into daily tasks, protect your streaks, reflect nightly, and get coaching inspired by history's brightest minds. Coming soon to the App Store.", "home.html", "home"),
     ("privacy/index.html", "Privacy Policy · Highva", "What Highva stores, what it shares with its AI provider, what it counts with analytics, and your choices.", "privacy.md", "privacy"),
     ("terms/index.html", "Terms of Use · Highva", "The terms for using Highva.", "terms.md", "terms"),
     ("support/index.html", "Support · Highva", "Contact Highva support and answers to common questions.", "support.html", "support"),
+    ("health-data/index.html", "Consumer Health Data Privacy Policy · Highva", "How Highva handles consumer health data, and how to make a request or appeal.", "health-data.md", "health-data"),
 ]
 
 
@@ -94,6 +100,7 @@ def page(out: str, title: str, description: str, body: str, key: str) -> str:
         for k, href, label in [("privacy", "privacy/", "Privacy"), ("terms", "terms/", "Terms"), ("support", "support/", "Support")]
     )
     url = SITE + "/" + out.replace("index.html", "")
+    health_link = f'<a href="{up}health-data/">Consumer Health Data Privacy Policy</a>' if PUBLISH_HEALTH else ''
     main_class = "home" if key == "home" else "doc"
     return f"""<!doctype html>
 <html lang="en">
@@ -121,7 +128,7 @@ def page(out: str, title: str, description: str, body: str, key: str) -> str:
 {body}
 </main>
 <footer class="bottom">
-  <nav><a href="{up}privacy/">Privacy Policy</a><a href="{up}terms/">Terms of Use</a><a href="{up}support/">Support</a></nav>
+  <nav><a href="{up}privacy/">Privacy Policy</a>{health_link}<a href="{up}terms/">Terms of Use</a><a href="{up}support/">Support</a></nav>
   <p>© 2026 Highva · <a href="mailto:{EMAIL}">{EMAIL}</a></p>
 </footer>
 </body>
@@ -131,6 +138,8 @@ def page(out: str, title: str, description: str, body: str, key: str) -> str:
 
 def main() -> None:
     for out, title, description, source, key in PAGES:
+        if key == "health-data" and not PUBLISH_HEALTH:
+            continue
         text = (ROOT / "content" / source).read_text()
         body = markdown(text) if source.endswith(".md") else text.strip()
         target = ROOT / out

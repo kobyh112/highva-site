@@ -1,8 +1,8 @@
 # Highva Terms of Use
 
-**Effective date:** Oct. 7, 2026 · **Last updated:** Nov. 29, 2026
+**Effective date:** Oct. 7, 2026 · **Last updated:** Nov. 30, 2026
 
-These terms are an agreement between you and Koby Hilbig ("we", "us"), the maker of
+These terms are an agreement between you and Erin Bailey ("we", "us"), the maker of
 Highva. By using Highva, you agree to them. If you don't agree, please don't use the app.
 
 ## 1. Who can use Highva
