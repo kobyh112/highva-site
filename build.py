@@ -29,7 +29,7 @@ SITE = "https://highva.app"
 EMAIL = "support@highva.app"
 
 # The Consumer Health Data Privacy Policy goes live with the app update that starts analytics off for under-18s.
-PUBLISH_HEALTH = False
+PUBLISH_HEALTH = True
 
 PAGES = [
     # (output, title, description, source, nav key)

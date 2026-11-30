@@ -16,6 +16,8 @@ support@highva.app.
   anonymous totals (like how many tasks are about exercise). Never your journal, chats, goal names, task words
   or "About you" answers. You can turn this off in **Account → Privacy**. No session recording.
 - **No ads, no tracking across apps, no selling.** We don't sell your data or share it for advertising.
+- **Consumer health data** (Washington's My Health My Data Act and similar laws): see our **Consumer Health Data
+  Privacy Policy** at https://highva.app/health-data/, including how to make a request or an appeal.
 
 ## 1. What's stored on your iPhone
 
@@ -105,17 +107,17 @@ a request and the network address it came from) for security and to fix problems
 ## 4. Product analytics (PostHog)
 
 To learn which parts of Highva help people and where they get stuck, the app sends **usage events** to
-**PostHog** (PostHog, Inc., United States; we use its US data center). It's **on by default**, and you can
-turn it off anytime in **Account → Privacy → Share usage analytics**. When it's off, nothing about how you
+**PostHog** (PostHog, Inc., United States; we use its US data center). It's **on by default for adults**. If your age in About you is under 18, it **starts off** (you can still turn it on).
+You can turn it on or off anytime in **Account → Privacy → Share usage analytics**; your choice always wins. When it's off, nothing about how you
 use the app is sent.
 
 **What's sent:**
 
 - which screens you open (as the screen's type, like "a goal page", never which goal), and actions like
-  creating a goal, checking off or missing a task (with the reason you picked: no time, forgot, low energy,
-  other), saving a journal entry, opening the vision board, or viewing the paywall
-- numbers and yes/no details about those actions, like how many tasks a new goal has, its category (such as
-  "Physical"), how many priorities a journal entry has, whether a note was written, or how many days since
+  creating a goal, checking off or missing a task (with the reason you picked: no time, forgot or other; "low energy" is
+  recorded as "other", so no health detail is sent), saving a journal entry, opening the vision board, or viewing the paywall
+- numbers and yes/no details about those actions, like how many tasks a new goal has, its category (such as "Financial"; Physical and Spiritual goals share one
+  value, so analytics can't tell them apart), how many priorities a journal entry has, whether a note was written, or how many days since
   you started
 - which onboarding screens you saw, how you heard about Highva (one of a few fixed answers, like "TikTok"
   or "a friend"; never anything you type under "Other"), whether you allowed notifications, which plan you
@@ -157,14 +159,15 @@ Our server also keeps a few **anonymous totals**: counts with no account ID, no 
   message that showed crisis resources, or while the coach is in its gentler mode.
 - **About-you totals (only if you opt in).** If you switch on **"Count my answers in Highva's anonymous
   totals"** (a separate, unchecked box on the last setup screen, or later in Account → Privacy or Account → Your
-  answers → About you; **off by default**), the app sends your answers
+  answers → About you; **off by default**, and **not offered if your age in About you is under 18**), the app sends your answers
   as broad groups (for example an age group like 25–34, never your exact age or your height and weight) at a
   few moments (when you finish onboarding, after a week, after a month, when a trial starts, and once a
   month while you use the app). They're counted on their own and next to simple usage facts (like goal
   categories or whether you're on Premium), never two "About you" answers together. This includes religion
   only if you opt in.
 
-Totals and analytics are on by default except the About-you totals, which need your opt-in. Turning off
+Totals and analytics are on by default for adults (off if you're under 18) except the About-you totals, which need your
+opt-in (and aren't offered under 18). Turning off
 **Share usage analytics** stops task and coach topics too. Because totals aren't linked to anyone, they can't
 be deleted for one person, and they stay if you delete your data.
 
@@ -262,6 +265,9 @@ totals, which you can turn off).
 
 Highva isn't meant for children under 13, and we don't knowingly collect data from them. If you think a
 child has used Highva, use **Delete my server data** on their phone, or contact us.
+
+**Teens (13 to 17).** If your age in About you is under 18, usage analytics starts off and the About-you totals
+aren't offered. The AI coach works the same at every age, and only after you agree to it.
 
 ## 13. Security
 
