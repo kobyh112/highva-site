@@ -32,7 +32,7 @@ EMAIL = "support@highva.app"
 PUBLISH_HEALTH = True
 
 # The crisis safety protocol (California SB 243 and good practice). Off until the owner approves the text.
-PUBLISH_CRISIS = False
+PUBLISH_CRISIS = True
 
 PAGES = [
     # (output, title, description, source, nav key)
